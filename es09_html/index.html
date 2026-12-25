@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Iscriviti al torneo scolastico</title>
+</head>
+<body>
+  <h1>Iscriviti al torneo scolastico</h1>
+
+  <form action="#" method="post">
+    <p>
+      <label for="nome">Nome:</label><br>
+      <input type="text" id="nome" name="nome" required>
+    </p>
+
+    <p>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+
+    <p>
+      <label for="gioco">Gioco:</label><br>
+      <select id="gioco" name="gioco" required>
+        <option value="">-- Scegli un gioco --</option>
+        <option value="calcio_balilla">Calcio balilla</option>
+        <option value="scacchi">Scacchi</option>
+        <option value="mario_kart">Mario Kart</option>
+      </select>
+    </p>
+
+    <fieldset>
+      <legend>Livello</legend>
+      <label>
+        <input type="radio" name="livello" value="principiante" required>
+        Principiante
+      </label>
+      <label>
+        <input type="radio" name="livello" value="esperto">
+        Esperto
+      </label>
+    </fieldset>
+
+    <p>
+      <label for="messaggio">Messaggio:</label><br>
+      <textarea id="messaggio" name="messaggio" rows="4" cols="40"></textarea>
+    </p>
+
+    <p>
+      <button type="submit">Invia</button>
+    </p>
+  </form>
+</body>
+</html>
