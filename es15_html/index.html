@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu di navigazione</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+
+    .menu {
+      background-color: #1e293b;
+      padding: 0 24px;
+    }
+
+    .menu ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 8px;
+    }
+
+    .menu a {
+      display: block;
+      padding: 16px 20px;
+      color: #f8fafc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .menu a:hover {
+      background-color: #2563eb;
+      color: #ffffff;
+    }
+
+    main {
+      padding: 32px 24px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="menu">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#chi-sono">Chi sono</a></li>
+      <li><a href="#hobby">Hobby</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+  </nav>
+
+  <main id="home">
+    <h1>Benvenuto</h1>
+    <p>Esempio di barra di navigazione orizzontale con Flexbox.</p>
+  </main>
+</body>
+</html>
