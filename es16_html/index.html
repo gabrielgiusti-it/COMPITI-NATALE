@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Iscriviti al torneo scolastico</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 36px 16px;
+      background-color: #eef2f6;
+      color: #1e293b;
+      font-family: Arial, sans-serif;
+    }
+
+    .modulo-box {
+      max-width: 480px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 28px 32px;
+      border-radius: 14px;
+      border: 1px solid #cbd5e1;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      margin: 0 0 20px;
+      font-size: 1.6rem;
+      color: #0f172a;
+    }
+
+    .campo {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #94a3b8;
+      border-radius: 8px;
+      background-color: #f8fafc;
+      color: #0f172a;
+      font-family: inherit;
+      font-size: 0.95rem;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    fieldset {
+      margin: 0 0 18px;
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background-color: #f8fafc;
+    }
+
+    legend {
+      padding: 0 6px;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+
+    .radio-opzione {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-right: 18px;
+      margin-bottom: 0;
+      font-weight: normal;
+      cursor: pointer;
+    }
+
+    button[type="submit"] {
+      width: 100%;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 8px;
+      background-color: #2563eb;
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <div class="modulo-box">
+    <h1>Iscriviti al torneo scolastico</h1>
+
+    <form action="#" method="post">
+      <div class="campo">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+      </div>
+
+      <div class="campo">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="campo">
+        <label for="gioco">Gioco:</label>
+        <select id="gioco" name="gioco" required>
+          <option value="">-- Scegli un gioco --</option>
+          <option value="calcio_balilla">Calcio balilla</option>
+          <option value="scacchi">Scacchi</option>
+          <option value="mario_kart">Mario Kart</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Livello</legend>
+        <label class="radio-opzione">
+          <input type="radio" name="livello" value="principiante" required>
+          Principiante
+        </label>
+        <label class="radio-opzione">
+          <input type="radio" name="livello" value="esperto">
+          Esperto
+        </label>
+      </fieldset>
+
+      <div class="campo">
+        <label for="messaggio">Messaggio:</label>
+        <textarea id="messaggio" name="messaggio"></textarea>
+      </div>
+
+      <button type="submit">Invia</button>
+    </form>
+  </div>
+</body>
+</html>
