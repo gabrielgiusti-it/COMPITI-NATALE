@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Bacheca polaroid</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background-color: #ece8e1;
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      color: #222222;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 0;
+      margin-bottom: 32px;
+    }
+
+    .bacheca {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      max-width: 1160px;
+      margin: 0 auto;
+    }
+
+    .polaroid {
+      background-color: #ffffff;
+      border: 1px solid #d4d0c8;
+      padding: 12px 12px 28px 12px;
+      width: 240px;
+      box-sizing: border-box;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .polaroid img {
+      display: block;
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .didascalia {
+      margin: 14px 0 0 0;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>La mia bacheca polaroid</h1>
+
+  <div class="bacheca">
+    <figure class="polaroid">
+      <img src="img/kyoto.jpeg" alt="Vicolo tradizionale di Kyoto al tramonto">
+      <figcaption class="didascalia">Kyoto al tramonto</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <img src="img/dolomiti.jpeg" alt="Cime delle Dolomiti all'alba">
+      <figcaption class="didascalia">Alba sulle Dolomiti</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <img src="img/islanda.jpeg" alt="Spiaggia di sabbia nera in Islanda">
+      <figcaption class="didascalia">Costa nera in Islanda</figcaption>
+    </figure>
+
+    <figure class="polaroid">
+      <img src="img/tokyo.jpeg" alt="Strada di Tokyo con luci al neon">
+      <figcaption class="didascalia">Notti al neon a Tokyo</figcaption>
+    </figure>
+  </div>
+</body>
+</html>
