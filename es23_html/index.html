@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Orario scolastico – Zebra striping</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 16px;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .contenitore {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 20px;
+      text-align: center;
+      color: #0f172a;
+      font-size: 1.9rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+    }
+
+    caption {
+      caption-side: top;
+      margin-bottom: 10px;
+      font-weight: bold;
+      color: #475569;
+      text-align: left;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 12px 14px;
+      text-align: left;
+    }
+
+    thead th {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    tbody th {
+      background-color: #e2e8f0;
+      color: #0f172a;
+      font-weight: 600;
+    }
+
+    /* Righe alternate (zebra striping) */
+    tbody tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    /* Effetto al passaggio del mouse */
+    tbody tr:hover {
+      background-color: #dbeafe;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenitore">
+    <h1>Il mio orario scolastico</h1>
+
+    <table>
+      <caption>Settimana tipo – 2^ ITIS</caption>
+      <thead>
+        <tr>
+          <th>Ora</th>
+          <th>Lunedì</th>
+          <th>Martedì</th>
+          <th>Mercoledì</th>
+          <th>Giovedì</th>
+          <th>Venerdì</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>1^ (08:00)</th>
+          <td>Matematica</td>
+          <td>Italiano</td>
+          <td>Informatica</td>
+          <td>Fisica</td>
+          <td>Inglese</td>
+        </tr>
+        <tr>
+          <th>2^ (09:00)</th>
+          <td>Storia</td>
+          <td>Matematica</td>
+          <td>Informatica</td>
+          <td>Italiano</td>
+          <td>Scienze</td>
+        </tr>
+        <tr>
+          <th>3^ (10:00)</th>
+          <td>Inglese</td>
+          <td>Fisica</td>
+          <td>Matematica</td>
+          <td>Lab. Informatica</td>
+          <td>Storia</td>
+        </tr>
+        <tr>
+          <th>4^ (11:00)</th>
+          <td>Scienze</td>
+          <td>Inglese</td>
+          <td>Italiano</td>
+          <td>Lab. Informatica</td>
+          <td>Matematica</td>
+        </tr>
+        <tr>
+          <th>5^ (12:00)</th>
+          <td>Educazione Fisica</td>
+          <td>Tecnologie</td>
+          <td>Storia</td>
+          <td>Inglese</td>
+          <td>Italiano</td>
+        </tr>
+        <tr>
+          <th>6^ (13:00)</th>
+          <td>Educazione Fisica</td>
+          <td>Tecnologie</td>
+          <td>Religione / Alt.</td>
+          <td>Scienze</td>
+          <td>Fisica</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
