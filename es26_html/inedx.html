@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Galleria fotografica a griglia</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background-color: #f4f6f9;
+      color: #1e293b;
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    .contenitore {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      text-align: center;
+      color: #0f172a;
+      font-size: 2rem;
+    }
+
+    .sottotitolo {
+      margin: 0 0 32px;
+      text-align: center;
+      color: #475569;
+    }
+
+    .galleria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    figure {
+      margin: 0;
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    figure:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    figcaption {
+      padding: 14px 16px;
+      text-align: center;
+      font-weight: 600;
+      color: #0f172a;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="contenitore">
+    <h1>Galleria fotografica</h1>
+    <p class="sottotitolo">Sei scatti disposti in una griglia ordinata e responsive con CSS Grid.</p>
+
+    <section class="galleria">
+      <figure>
+        <img src="img/dolomiti.jpeg" alt="Cime delle Dolomiti all'alba con nebbia mattutina">
+        <figcaption>Alba sulle Dolomiti</figcaption>
+      </figure>
+
+      <figure>
+        <img src="img/kyoto.jpeg" alt="Vicolo tradizionale di Kyoto illuminato dalle lanterne">
+        <figcaption>Lanternine a Kyoto</figcaption>
+      </figure>
+
+      <figure>
+        <img src="img/islanda.jpeg" alt="Spiaggia di sabbia nera in Islanda con colonne di basalto">
+        <figcaption>Costa nera in Islanda</figcaption>
+      </figure>
+
+      <figure>
+        <img src="img/tokyo.jpeg" alt="Strada di Tokyo con insegne al neon di notte">
+        <figcaption>Notti al neon a Tokyo</figcaption>
+      </figure>
+
+      <figure>
+        <img src="img/olympus_mons.jpeg" alt="Tramonto sul vulcano marziano Olympus Mons">
+        <figcaption>Tramonto su Olympus Mons</figcaption>
+      </figure>
+
+      <figure>
+        <img src="img/valles_marineris.jpeg" alt="Canyon di Valles Marineris con pareti rosse">
+        <figcaption>Canyon Valles Marineris</figcaption>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>
