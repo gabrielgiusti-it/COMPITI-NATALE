@@ -1,0 +1,76 @@
+1. Che cosa significa l'acronimo CSS?
+[ ] Computer Style System
+[x] Cascading Style Sheets
+[ ] Creative Script Syntax
+[ ] Central Style Source
+
+2. Qual è il modo migliore e più ordinato per collegare un file CSS esterno a un sito di più pagine?
+[ ] Usare l'attributo style="..." su ogni tag
+[x] Scrivere il tag <link rel="stylesheet" href="style.css"> dentro <head>
+[ ] Scrivere il tag <css>style.css</css> dentro <body>
+[ ] Incollare il codice CSS dentro un tag <footer>
+
+3. Nel codice CSS, quale simbolo si usa per selezionare una classe HTML?
+[ ] Il cancelletto #
+[x] Il punto .
+[ ] L'asterisco *
+[ ] Il punto e virgola ;
+
+4. Nel codice CSS, quale simbolo si usa per selezionare un elemento tramite il suo id univoco?
+[ ] Il punto .
+[ ] I due punti :
+[x] Il cancelletto #
+[ ] La barra /
+
+5. Qual è la sintassi corretta per cambiare il colore del testo di tutti i paragrafi in blu?
+[ ] p { text-color: blue; }
+[x] p { color: blue; }
+[ ] p [ color = blue; ]
+[ ] <p> { font-color: blue; }
+
+6. Nel Box Model, qual è la differenza tra padding e margin?
+[ ] Il padding è lo spazio esterno al bordo; il margin è lo spazio interno.
+[x] Il padding è lo spazio interno tra contenuto e bordo; il margin è lo spazio esterno al bordo.
+[ ] Non esiste alcuna differenza, sono sinonimi.
+[ ] Il margin funziona solo sulle immagini, il padding solo sui testi.
+
+7. A che cosa serve la proprietà CSS background-color?
+[ ] A cambiare il colore del testo evidenziato
+[x] A impostare il colore di sfondo di un elemento
+[ ] A colorare solo i bordi esterni di una tabella
+[ ] A nascondere un elemento dalla pagina
+
+8. Quale proprietà si usa per eliminare la sottolineatura predefinita dei collegamenti ipertestuali (<a>)?
+[ ] underline: none;
+[x] text-decoration: none;
+[ ] font-style: normal;
+[ ] border-bottom: 0;
+
+Compiti delle Vacanze – HTML e CSS (Classe 2^ ITIS) Page 9 of 10
+
+9. Quale pseudo-classe permette di cambiare l'aspetto di un pulsante o di un link quando ci si passa
+sopra con il mouse?
+[ ] :click
+[ ] :active
+[x] :hover
+[ ] :over
+
+10. Perché una regola CSS si definisce "a cascata" (Cascading)?
+A cascata perchè il browser decide quale è più imprtante e quale è meno prioritaria.
+
+11. Scrivi brevemente a che cosa serve display: flex; e indica una proprietà che si usa insieme ad
+esso:
+display: flex; attiva il layout Flexbox su un contenitore, permettendo di allineare e distribuire i figli lungo un asse (di solito in riga o in colonna) in modo flessibile. Una proprietà tipica usata insieme è gap (oppure justify-content o align-items).
+
+12. Correggi gli eventuali errori presenti in questo frammento CSS e riscrivilo corretto:
+h1 { font-size 24px color: red; text-align: centro; }
+Errori presenti:
+
+    manca : dopo font-size (font-size 24px);
+
+    manca ; alla fine della dichiarazione font-size: 24px;
+
+    centro non è un valore valido per text-align (in CSS si usa center).
+
+h1 { font-size: 24px; color: red; text-align: center; }
+
