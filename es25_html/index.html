@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Form di contatto elegante</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 16px;
+      background-color: #eef2f6;
+      color: #1e293b;
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    .form-card {
+      max-width: 520px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 14px;
+      padding: 32px;
+      box-sizing: border-box;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      color: #0f172a;
+    }
+
+    .sottotitolo {
+      margin: 0 0 24px;
+      color: #475569;
+      font-size: 0.95rem;
+    }
+
+    .campo {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: #0f172a;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      background-color: #f8fafc;
+      color: #0f172a;
+      font-family: inherit;
+      font-size: 0.95rem;
+      box-sizing: border-box;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      background-color: #ffffff;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.16);
+    }
+
+    fieldset {
+      margin: 0 0 20px;
+      padding: 14px 16px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      background-color: #f8fafc;
+    }
+
+    legend {
+      padding: 0 6px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: #0f172a;
+    }
+
+    .radio-opzione {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-right: 20px;
+      margin-bottom: 0;
+      font-weight: 400;
+      cursor: pointer;
+    }
+
+    button[type="submit"] {
+      width: 100%;
+      padding: 14px 20px;
+      border: none;
+      border-radius: 10px;
+      background-color: #2563eb;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #1d4ed8;
+    }
+
+    button[type="submit"]:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-card">
+    <h1>Contattaci</h1>
+    <p class="sottotitolo">Compila il modulo per iscriverti al torneo o chiedere informazioni.</p>
+
+    <form action="#" method="post">
+      <div class="campo">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Es. Marco Rossi" required>
+      </div>
+
+      <div class="campo">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="nome@esempio.it" required>
+      </div>
+
+      <div class="campo">
+        <label for="gioco">Gioco o argomento</label>
+        <select id="gioco" name="gioco" required>
+          <option value="">-- Seleziona un'opzione --</option>
+          <option value="calcio_balilla">Calcio balilla</option>
+          <option value="scacchi">Scacchi</option>
+          <option value="mario_kart">Mario Kart</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Livello</legend>
+        <label class="radio-opzione">
+          <input type="radio" name="livello" value="principiante" required>
+          Principiante
+        </label>
+        <label class="radio-opzione">
+          <input type="radio" name="livello" value="esperto">
+          Esperto
+        </label>
+      </fieldset>
+
+      <div class="campo">
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" placeholder="Scrivi qui la tua richiesta..."></textarea>
+      </div>
+
+      <button type="submit">Invia messaggio</button>
+    </form>
+  </div>
+</body>
+</html>
